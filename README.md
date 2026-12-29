@@ -19,6 +19,12 @@ cd ml4w-wifi-popup
 
 You need ML4W with Quickshell, NetworkManager and FiraCode Nerd Font. `iw` (shows networks during a scan) and `nm-connection-editor` (the Network settings button) are optional.
 
+### Or let your AI agent do it
+
+Paste this into Claude Code, Codex or a similar agent:
+
+> Install the Wi-Fi popup from https://github.com/ayman2ppp2/ml4w-wifi-popup on this computer. Follow its AGENTS.md.
+
 ## Open it
 
 **Waybar:** click the network icon.
