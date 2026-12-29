@@ -26,7 +26,7 @@ You need ML4W with Quickshell, NetworkManager and FiraCode Nerd Font. `iw` (show
 **ML4W's Quickshell bar** has no network icon, so add a shortcut to your keybindings in `~/.config/hypr/conf/keybindings/`:
 
 ```lua
-hl.bind(mainMod .. " + ALT + W", hl.dsp.exec_cmd("qs ipc call wifi toggle"), { description = "Toggle the Wi-Fi popup" })
+hl.bind(mainMod .. " + ALT + N", hl.dsp.exec_cmd("qs ipc call wifi toggle"), { description = "Toggle the Wi-Fi popup" })
 ```
 
 Pick another key if you already use that one.
