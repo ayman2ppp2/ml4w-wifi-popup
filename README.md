@@ -9,6 +9,8 @@ A fast Wi-Fi dropdown for [ML4W OS](https://github.com/mylinuxforwork/dotfiles) 
 - Live internet latency, measured by pinging 1.1.1.1 only while the popup is open
 - Switches for your NetworkManager VPNs, and for NetBird if it's installed
 
+> **Made for ML4W 2.12.3 with Waybar.** On another ML4W version, bar or window manager you'll need to customize it. [AGENTS.md](AGENTS.md) lists what to change, for you or your AI agent.
+
 ## Install
 
 ```bash
@@ -23,7 +25,7 @@ You need ML4W with Quickshell, NetworkManager and FiraCode Nerd Font. `iw` (show
 
 Paste this into Claude Code, Codex or a similar agent:
 
-> Install the Wi-Fi popup from https://github.com/ayman2ppp2/ml4w-wifi-popup on this computer. Follow its AGENTS.md.
+> Install the Wi-Fi popup from https://github.com/ayman2ppp2/ml4w-wifi-popup on this computer. Follow its AGENTS.md and adapt it to my ML4W version and window manager.
 
 ## Open it
 
